@@ -14,7 +14,7 @@ ensure_current(
         ("core.runtime", "EngineLifecycle", "proactive_scope"),
         ("core.world_bridge", "WorldBridge", "_group_wake_scope_v2"),
     ],
-    version="0.2.0",
+    version="0.3.0",
 )
 
 import asyncio
